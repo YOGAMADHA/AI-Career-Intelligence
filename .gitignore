@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.sqlite
+career_intelligence.db
+
+# Node.js
+node_modules/
+dist/
+build/
+.env
+
+# OS
+.DS_Store
